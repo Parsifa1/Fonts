@@ -18,6 +18,9 @@ shape = 700
 menu = 700
 css = 700
 
+[buildPlans.IosevkaCloudtide.widths]
+Normal = "default.Normal"
+
 [buildPlans.IosevkaCloudtide.slopes.Upright]
 angle = 0
 shape = "upright"
